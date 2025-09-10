@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brandbook - Barbie | Identidad de Marca</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    /* Pantone 219C approx: #E0218A (use official Pantone references for print) */
+    :root{
+      --barbie-pink:#E0218A;
+      --barbie-pink-dark:#c01874;
+      --accent-1:#FFD6EA;
+      --accent-2:#60D6D6;
+      --accent-3:#FFD54A;
+      --bg:#fff9fb;
+      --muted:#6b6b6b;
+      --container:1100px;
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Montserrat,system-ui,-apple-system,'Segoe UI',Roboto,"Helvetica Neue",Arial; background:linear-gradient(180deg,var(--bg),#fff); color:#222; margin:0; line-height:1.5}
+    .wrap{max-width:var(--container);margin:32px auto;padding:24px}
+
+    header.brand{display:flex;align-items:center;gap:20px;padding:18px;border-radius:12px;background:linear-gradient(90deg, rgba(224,33,138,0.06), rgba(224,33,138,0.02));}
+    .logo-mark{display:flex;align-items:center;gap:14px}
+    .logo-mark .word{font-family:'Great Vibes',cursive;font-size:48px;color:var(--barbie-pink);letter-spacing:2px}
+    .logo-mark .tag{font-weight:600;color:var(--muted);font-size:13px}
+
+    nav.toc{margin-left:auto}
+    nav.toc a{font-weight:600;color:var(--barbie-pink-dark);text-decoration:none;margin-left:12px}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:22px}
+    .card{background:#fff;border-radius:var(--radius);padding:20px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+
+    h2{margin:0 0 12px 0;font-size:20px;color:#222}
+    p.lead{color:var(--muted);margin:0 0 14px 0}
+
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+    /* Color palette */
+    .palette{display:flex;gap:12px;align-items:center}
+    .swatch{width:74px;height:74px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,0.08);cursor:pointer}
+    .swatch small{font-size:11px;opacity:0.95}
+
+    /* Typography */
+    .type-sample{padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(0,0,0,0.01),#fff);}
+    .logo-sample{font-family:'Great Vibes',cursive;font-size:46px;color:var(--barbie-pink)}
+    .h1{font-size:32px;font-weight:800}
+    .h2{font-size:20px;font-weight:600}
+
+    /* Lists */
+    ul.values{padding-left:18px}
+    ul.values li{margin-bottom:8px}
+
+    /* Sound button */
+    .sound-btn{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--barbie-pink),var(--barbie-pink-dark));color:#fff;border:none;cursor:pointer;font-weight:700}
+
+    /* Responsive */
+    @media (max-width:920px){.hero{grid-template-columns:1fr}nav.toc{margin-left:0;margin-top:12px} .grid-3{grid-template-columns:1fr 1fr}}
+    @media (max-width:560px){.grid-3{grid-template-columns:1fr}}
+
+    /* Small helpers */
+    .muted{color:var(--muted);font-size:14px}
+    .kpi{display:flex;gap:12px;align-items:center}
+    .kpi strong{font-size:20px}
+
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand">
+      <div class="logo-mark">
+        <div class="word">Barbie</div>
+        <div class="tag">Brandbook — Identidad</div>
+      </div>
+      <nav class="toc">
+        <a href="#logo">Logo</a>
+        <a href="#mision">Misión</a>
+        <a href="#valores">Valores</a>
+        <a href="#tipografia">Tipografía</a>
+        <a href="#colores">Colores</a>
+        <a href="#marketing">Marketing</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <section class="card">
+        <h2 id="logo">Logo: guía rápida</h2>
+        <p class="lead">El logotipo es la firma manuscrita de la marca. Debe usarse en rosa sobre fondos claros o en blanco/negro para aplicaciones reversas.</p>
+        <div class="type-sample">
+          <div class="logo-sample">Barbie</div>
+          <p class="muted">Usa versiones vectoriales del logotipo con suficiente espacio libre. Zona de protección: mínimo la altura de la 'B' a su alrededor.</p>
+        </div>
+
+        <hr style="margin:18px 0">
+        <h2 id="mision">Misión</h2>
+        <p class="lead">Mostrar que las niñas (y niños) pueden ser lo que quieran ser, inspirando a través del juego, la creatividad y la representación diversa.</p>
+        <div class="kpi" style="margin-top:10px">
+          <div>
+            <small class="muted">Declaración</small>
+            <div><strong>Empoderar mediante el juego</strong></div>
+          </div>
+        </div>
+
+        <hr style="margin:18px 0">
+        <h2 id="valores">Valores</h2>
+        <ul class="values">
+          <li><strong>Empoderamiento:</strong> Mensajes y productos que impulsan la ambición y la confianza.</li>
+          <li><strong>Inclusión:</strong> Representación de cuerpos, etnias y capacidades diversas.</li>
+          <li><strong>Creatividad:</strong> Productos que fomentan el juego abierto y la imaginación.</li>
+          <li><strong>Optimismo:</strong> Comunicación positiva, esperanzadora y alegre.</li>
+          <li><strong>Glamour:</strong> Conexión constante con moda y estilo.</li>
+        </ul>
+
+      </section>
+
+      <aside class="card">
+        <h2 class="h2">Quick actions</h2>
+        <p class="muted">Herramientas rápidas para tu implementación web</p>
+        <div style="margin-top:12px">
+          <button class="sound-btn" id="playSound">Reproducir identidad sonora</button>
+        </div>
+
+        <hr style="margin:18px 0">
+        <h2 class="h2">Contacto</h2>
+        <p class="muted">Equipo de marca — Email: brand@ejemplo.com</p>
+
+        <hr style="margin:18px 0">
+        <h2 class="h2">Descarga</h2>
+        <p class="muted">Copia y pega este HTML en tu proyecto. Para assets (logo vector), solicita archivos .AI / .SVG al equipo de diseño.</p>
+      </aside>
+    </div>
+
+    <section class="card" style="margin-top:18px">
+      <h2 id="tipografia">Tipografía</h2>
+      <p class="lead">Combinación emocional: logotipo manuscrito + tipografía sans serif para cuerpo y UI.</p>
+      <div class="grid-3" style="margin-top:14px">
+        <div class="type-sample">
+          <div class="logo-sample">Barbie</div>
+          <small class="muted">Uso: encabezados icónicos, hero y logotipo</small>
+        </div>
+        <div class="type-sample">
+          <div class="h1">Montserrat Bold — Título H1</div>
+          <div style="margin-top:8px" class="muted">Uso: títulos grandes, páginas de producto</div>
+        </div>
+        <div class="type-sample">
+          <div style="font-weight:300">Montserrat Light — Texto de apoyo y body copy. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+          <div style="margin-top:8px" class="muted">Uso: párrafos, llamadas a la acción largas.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2 id="colores">Paleta de Colores</h2>
+      <p class="lead">La paleta gira alrededor de Rosa Barbie (Pantone 219C). Complementa con blanco, negro y acentos vibrantes.</p>
+      <div style="margin-top:12px" class="palette">
+        <div class="swatch" title="Pantone 219C - #E0218A" style="background:var(--barbie-pink)" data-hex="#E0218A"><small>#E0218A</small></div>
+        <div class="swatch" title="Darker" style="background:var(--barbie-pink-dark)" data-hex="#C01874"><small>#C01874</small></div>
+        <div class="swatch" title="Accent 1" style="background:var(--accent-1);color:#000;font-weight:700" data-hex="#FFD6EA"><small>#FFD6EA</small></div>
+        <div class="swatch" title="Accent 2" style="background:var(--accent-2)" data-hex="#60D6D6"><small>#60D6D6</small></div>
+        <div class="swatch" title="Accent 3" style="background:var(--accent-3)" data-hex="#FFD54A"><small>#FFD54A</small></div>
+      </div>
+      <p class="muted" style="margin-top:10px">Haz click en un color para copiar el código hex al portapapeles.</p>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2 id="marketing">Marketing & Comunicaciones</h2>
+      <p class="lead">Estrategia híbrida: nostalgia para audiencias adultas + mensajes de empoderamiento para nuevas generaciones.</p>
+      <ul class="values">
+        <li><strong>Storytelling:</strong> Narrativas que muestran carreras, sueños y diversidad.</li>
+        <li><strong>Colaboraciones:</strong> Moda, música, cine y artistas para mantener relevancia cultural.</li>
+        <li><strong>Canales:</strong> TV, cine, redes sociales, e‑commerce y retail experiencial.</li>
+        <li><strong>KPIs sugeridos:</strong> awareness, sentiment positivo, share of voice y conversión en empaques coleccionables.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2 id="empaques">Empaques</h2>
+      <p class="lead">El empaque anticipa la experiencia: diseño aspiracional, ventana para ver el producto y variedad para coleccionistas.</p>
+      <ul class="values">
+        <li><strong>Material:</strong> Cartón de alta calidad + ventana PET en ediciones estándar. Acabados premium: stamping y barniz UV en ediciones especiales.</li>
+        <li><strong>Mensajes en caja:</strong> Micro-copy que refuerce la misión (ej. "You can be anything").</li>
+        <li><strong>Differenciadores:</strong> Código QR con contenido AR o historias de personajes para ampliar la narrativa.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2 id="sonido">Sonido / Música</h2>
+      <p class="lead">Identidad sonora alegre, pop y optimista que acompaña trailers, anuncios y experiencias físicas.</p>
+      <ul class="values">
+        <li><strong>Características:</strong> Melodías cortas, ritmo enérgico, texturas brillantes.</li>
+        <li><strong>Uso:</strong> Jingles para campañas, stems para spots y música original para películas.</li>
+        <li><strong>Implementación:</strong> Bank de stems curado por mood (aspiracional, playful, épico).</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2 id="experiencias">Experiencias</h2>
+      <p class="lead">Crear mundos donde fans interactúan con la marca: showrooms, dreamhouses, expos y colaboraciones.</p>
+      <ul class="values">
+        <li><strong>Eventos:</strong> Experiencias inmersivas con photo-opportunities y productos exclusivos.</li>
+        <li><strong>Retail:</strong> Tiendas pop-up con personalización y talleres creativos.</li>
+        <li><strong>Digital:</strong> AR filters, series cortas y contenido UGC para amplificar la voz de la comunidad.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2 id="tono">Tono de Voz</h2>
+      <p class="lead">Lenguaje optimista, motivador y cercano. Claro, inclusivo y con un toque de glamour.</p>
+      <div style="margin-top:10px">
+        <p><strong>Directrices:</strong></p>
+        <ul class="values">
+          <li><strong>Siempre positivo:</strong> Evita lenguaje peyorativo o limitante.</li>
+          <li><strong>Inspirador:</strong> Usa verbos que impulsen la acción (soñar, crear, liderar).</li>
+          <li><strong>Cercano:</strong> Tono conversacional, sin ser infantil.</li>
+          <li><strong>Inclusivo:</strong> Evita estereotipos; usa lenguaje que acoja diversas identidades.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      Diseñado como prototipo de brandbook • Ajusta paleta y assets oficiales según archivos de diseño de Mattel.
+    </footer>
+  </div>
+
+  <script>
+    // Copy color hex on click
+    document.querySelectorAll('.swatch').forEach(el=>{
+      el.addEventListener('click',async ()=>{
+        const hex = el.getAttribute('data-hex');
+        try{ await navigator.clipboard.writeText(hex); el.innerHTML='<small>Copiado</small>'; setTimeout(()=>el.innerHTML='<small>'+hex+'</small>',900);}catch(e){alert('No se pudo copiar. Copia manualmente: '+hex)}
+      })
+    })
+
+    // Simple audio identity using WebAudio API
+    document.getElementById('playSound').addEventListener('click', ()=>{
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const master = ctx.createGain(); master.gain.value = 0.12; master.connect(ctx.destination);
+      const now = ctx.currentTime;
+      const notes = [784, 988, 1174, 1568]; // G5, B5, D6, G6 - bright arpeggio
+      notes.forEach((f,i)=>{
+        const o = ctx.createOscillator();
+        o.type = 'sine';
+        o.frequency.value = f;
+        const g = ctx.createGain();
+        g.gain.setValueAtTime(0, now + i*0.12);
+        g.gain.linearRampToValueAtTime(1, now + i*0.12 + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.001, now + i*0.12 + 0.42);
+        o.connect(g); g.connect(master); o.start(now + i*0.12); o.stop(now + i*0.12 + 0.45);
+      })
+    })
+  </script>
+</body>
+</html>
